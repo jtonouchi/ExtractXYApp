@@ -30,7 +30,7 @@ We may update this Privacy Policy from time to time. Any modifications will be e
 
 ## 8. Contact Information
 For questions or inquiries regarding these Terms or Privacy Policy, please contact:
-* **Support Email:** `jontonouchi.extractxy@gmail.com`
+* **Support Email:** `support@jtsimulation.com`
 
 
 
