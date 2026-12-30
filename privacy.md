@@ -1,7 +1,7 @@
 
 # Privacy Policy
 
-**Last Updated:** August 17, 2026
+**Last Updated:** December 29, 2026
 
 ## 1. Commitment to Privacy
 Extract XY is designed to prioritize user privacy in full compliance with Apple's App Store Review Guidelines regarding data minimization and user data protection.
@@ -19,16 +19,19 @@ To manage in-app purchase validation, Extract XY integrates with **RevenueCat**.
 * **No Tracking:** RevenueCat does not collect personally identifying information or track users across third-party apps and websites for advertising.
 * For further detail, refer to [RevenueCat's Privacy Policy](https://www.revenuecat.com/privacy/).
 
-## 5. Clipboard Usage
-When you export or copy digitized plot data, it is written locally to your device's clipboard so you can paste it into other iOS applications. Extract XY does not transmit or read clipboard contents outside of explicit user export actions.
+## 5. Clipboard & File Exports
+When you copy data to the clipboard or export a text file, data moves only according to actions you explicitly initiate on iOS. Be mindful when pasting into third-party apps or sharing exported files, as those destinations are governed by their own privacy policies.
 
-## 6. Children's Privacy
+## 6. Retention & Deletion
+Because there are no accounts or cloud plot storage, removing local files/exports and uninstalling Extract XY removes local App data from your device (subject to iOS system caches and your Apple ID’s App Store purchase record).
+
+## 7. Children's Privacy
 The App does not collect personal data from anyone, including children under the age of 13.
 
-## 7. Updates to Policy
+## 8. Updates to Policy
 We may update this Privacy Policy from time to time. Any modifications will be effective upon posting the revised policy within the App or on our App Store product page.
 
-## 8. Contact Information
+## 9. Contact Information
 For questions or inquiries regarding these Terms or Privacy Policy, please contact:
 * **Support Email:** `support@jtsimulation.com`
 
